@@ -97,20 +97,6 @@
     lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
   }
 
-  // Demo forms (not connected to any service)
-  function demoForm(id, message) {
-    var form = document.getElementById(id);
-    if (!form) return;
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var note = form.querySelector('.form-note');
-      if (!form.checkValidity()) { form.reportValidity(); return; }
-      note.textContent = message;
-    });
-  }
-  demoForm('summonForm', 'Thanks! This demo form isn’t connected yet, so your request wasn’t sent.');
-  demoForm('joinForm', 'Thanks! This demo form isn’t connected yet, so your email wasn’t saved.');
-
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();

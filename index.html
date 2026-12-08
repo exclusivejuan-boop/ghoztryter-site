@@ -36,10 +36,8 @@
       <a href="origin.html">Origin</a>
       <a href="#bio">Bio</a>
       <a href="#gallery">Gallery</a>
-      <a href="#summon">Summon a Show</a>
-      <a href="#join">Join</a>
     </nav>
-    <a class="btn btn-fire btn-sm header-cta" href="#music">Listen Now</a>
+    <a class="btn btn-fire btn-sm header-cta" href="https://open.spotify.com/playlist/3mcJCUcxyWxYxGGFax2dXi" target="_blank" rel="noopener">Listen Now</a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
       <span></span><span></span><span></span>
     </button>
@@ -67,7 +65,7 @@
         <p class="eyebrow">New Single &nbsp;·&nbsp; Nov 19, 2025</p>
         <h2 class="latest-title">Come Back</h2>
         <div class="btn-row">
-          <a class="btn btn-fire" href="https://open.spotify.com/album/3Qso4RPKAv7RBdQB6Kh3I5" target="_blank" rel="noopener">
+          <a class="btn btn-fire" href="https://open.spotify.com/playlist/3mcJCUcxyWxYxGGFax2dXi" target="_blank" rel="noopener">
             <svg class="ico" aria-hidden="true"><use href="#i-play"/></svg> Listen Now
           </a>
           <a class="btn btn-chrome" href="#music">All Platforms</a>
@@ -93,7 +91,6 @@
       <li><a class="platform" href="https://music.amazon.com/artists/B0DWKZ8TZ7" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-amazon"/></svg><span>Amazon Music</span></a></li>
       <li><a class="platform" href="https://music.youtube.com/channel/UCR6nwqRlxS99FzeF16ZcMYQ" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ytm"/></svg><span>YouTube Music</span></a></li>
       <li><a class="platform" href="https://www.deezer.com/artist/302086481" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-deezer"/></svg><span>Deezer</span></a></li>
-      <li><a class="platform" href="https://suno.com/playlist/00bcf357-29df-4b83-95b8-40388216d6cf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-suno"/></svg><span>Suno</span></a></li>
     </ul>
 
     <div class="player-grid">
@@ -318,10 +315,15 @@
             <span class="knob knob-2"><i></i></span>
           </div>
 
+          <div class="fm-full-wrap">
+            <a class="btn btn-neon-pink fm-full-btn" href="https://open.spotify.com/playlist/3mcJCUcxyWxYxGGFax2dXi" target="_blank" rel="noopener">&#9654; PLAY FULL STATION ON SPOTIFY (SHUFFLE)</a>
+          </div>
+
           <!-- Playlist embed slot -->
           <div class="radio-slot has-embed" id="radioSlot">
             <iframe title="Ghozt FM playlist on Spotify" src="https://open.spotify.com/embed/playlist/3mcJCUcxyWxYxGGFax2dXi?utm_source=generator&amp;theme=0" width="100%" height="380" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
           </div>
+          <p class="fm-note">Log in to Spotify for full songs, or hit the button to tune in on the app.</p>
 
           <div class="btn-row radio-cta">
             <a class="btn btn-fire" id="followSpotify" href="https://open.spotify.com/playlist/3mcJCUcxyWxYxGGFax2dXi" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-spotify"/></svg> Follow the playlist on Spotify</a>
@@ -396,54 +398,6 @@
   </div>
 </section>
 
-<!-- ============ SUMMON A SHOW ============ -->
-<section class="section summon" id="summon" aria-labelledby="summon-title">
-  <div class="wrap">
-    <div class="ticket">
-      <div class="ticket-stub" aria-hidden="true">
-        <span>ADMIT ONE</span>
-        <span class="stub-no">Nº 0086</span>
-      </div>
-      <div class="ticket-body">
-        <p class="eyebrow">Live &nbsp;·&nbsp; Coming Soon</p>
-        <h2 class="sec-title chrome" id="summon-title">Summon a Show</h2>
-        <p class="ticket-lead">Want Ghozt Ryter haunting your city? Tell him where to appear. Fan requests help decide where the ghost shows up next.</p>
-        <ul class="tour-list">
-          <li><span class="tour-date">TBA</span><span class="tour-place">Your City</span><span class="tour-status">Summon him below</span></li>
-        </ul>
-        <form class="form" id="summonForm" novalidate>
-          <div class="field-row">
-            <label>Your city
-              <input type="text" name="city" placeholder="e.g. Los Angeles, CA" autocomplete="address-level2" required>
-            </label>
-            <label>Your email
-              <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
-            </label>
-          </div>
-          <button class="btn btn-fire" type="submit">Summon Ghozt</button>
-          <p class="form-note" role="status" aria-live="polite"></p>
-          <p class="placeholder-note">Demo form: not connected yet, so requests aren’t saved. Hook it up to a form service before launch.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ EMAIL SIGN-UP ============ -->
-<section class="section join" id="join" aria-labelledby="join-title">
-  <div class="wrap join-inner">
-    <p class="eyebrow">The Inner Circle</p>
-    <h2 class="sec-title chrome" id="join-title">Join the Afterlife</h2>
-    <p class="sec-sub">Get new singles, music videos and behind-the-scenes drops before anyone else.</p>
-    <form class="form form-inline" id="joinForm" novalidate>
-      <label class="sr-only" for="joinEmail">Email address</label>
-      <input id="joinEmail" type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
-      <button class="btn btn-fire" type="submit">Sign Me Up</button>
-      <p class="form-note" role="status" aria-live="polite"></p>
-    </form>
-    <p class="placeholder-note">Demo form: not connected yet, so emails aren’t collected.</p>
-  </div>
-</section>
 </main>
 
 <!-- ============ FOOTER ============ -->
@@ -455,7 +409,6 @@
       <li><a href="https://open.spotify.com/artist/3GbeikHRbJTuB5XWxczJN9" target="_blank" rel="noopener" aria-label="Spotify"><svg class="ico" aria-hidden="true"><use href="#i-spotify"/></svg><span>Spotify</span></a></li>
       <li><a href="https://music.apple.com/us/artist/ghozt-ryter/1795243252" target="_blank" rel="noopener" aria-label="Apple Music"><svg class="ico" aria-hidden="true"><use href="#i-apple"/></svg><span>Apple Music</span></a></li>
       <li><a href="https://music.youtube.com/channel/UCR6nwqRlxS99FzeF16ZcMYQ" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg><span>YouTube</span></a></li>
-      <li><a href="https://suno.com/playlist/00bcf357-29df-4b83-95b8-40388216d6cf" target="_blank" rel="noopener" aria-label="Suno playlist"><svg class="ico" aria-hidden="true"><use href="#i-suno"/></svg><span>Suno</span></a></li>
     </ul>
     <p class="footer-ai">Ghozt Ryter is an AI-created rock persona.</p>
     <p class="footer-copy">© <span id="year">2026</span> Ghozt Ryter &nbsp;·&nbsp; ℗ 8825961 Records DK</p>
@@ -478,7 +431,6 @@
   <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></symbol>
   <symbol id="i-ytm" viewBox="0 0 24 24"><path d="M12 0C5.38 0 0 5.38 0 12s5.38 12 12 12 12-5.38 12-12S18.62 0 12 0zm0 2.4c5.3 0 9.6 4.3 9.6 9.6s-4.3 9.6-9.6 9.6-9.6-4.3-9.6-9.6 4.3-9.6 9.6-9.6zM9.6 7.2v9.6l7.2-4.8-7.2-4.8z"/></symbol>
   <symbol id="i-deezer" viewBox="0 0 24 24"><path d="M18.81 1.5h5.19v3.06h-5.19V1.5zm0 4.57h5.19v3.06h-5.19V6.07zm0 4.56h5.19v3.06h-5.19v-3.06zM12.6 10.63h5.19v3.06H12.6v-3.06zm6.21 4.56h5.19v3.06h-5.19v-3.06zm-6.21 0h5.19v3.06H12.6v-3.06zM6.4 15.19h5.19v3.06H6.4v-3.06zm-6.4 0h5.19v3.06H0v-3.06zm6.4-4.56h5.19v3.06H6.4v-3.06z"/></symbol>
-  <symbol id="i-suno" viewBox="0 0 24 24"><path d="M12 2.2c.5 3.9 2.2 6.6 5.3 8.2.6.3.6 1 0 1.3-3.1 1.6-4.8 4.3-5.3 8.2-.1.6-.9.6-1 0-.5-3.9-2.2-6.6-5.3-8.2-.6-.3-.6-1 0-1.3 3.1-1.6 4.8-4.3 5.3-8.2.1-.6.9-.6 1 0z"/></symbol>
   <symbol id="i-instagram" viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></symbol>
   <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 1l2.2 6.6L21 10l-6.8 2.4L12 19l-2.2-6.6L3 10l6.8-2.4z"/></symbol>
   <symbol id="i-radio" viewBox="0 0 24 24"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h13A2.5 2.5 0 0 1 21 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-9zm3 2a1 1 0 0 0 0 2h6a1 1 0 0 0 0-2H6zm0 3.5a1 1 0 0 0 0 2h6a1 1 0 0 0 0-2H6zm10.5-3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM7.2 2.3l9.4 2.2-.4 1.5L6.8 3.8l.4-1.5z"/></symbol>
